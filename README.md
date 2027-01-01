@@ -6,7 +6,7 @@ It currently supports downloads single and muiltiple file downloads from single 
 
 Authors
 ----
-* Wes Vial ([wevial] (https://github.com/wevial))
+* Wes Vial ([kokovial] (https://github.com/kokovial))
 * Sophie Rapoport ([sfrapoport] (https://github.com/sfrapoport))
 
 
